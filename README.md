@@ -1,2 +1,2 @@
-# Descriptive-statistics
+# Descriptive-statis
 Assignment 
